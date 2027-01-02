@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "slug": "qorafyloai.com",
+  "brand": "Qorafylo",
+  "vertical": "games",
+  "version": "v5_codex",
+  "mode": "pure_clone",
+  "crypto_pay": {
+    "enabled": true,
+    "assets": [
+      "USDT_BEP20",
+      "BTC"
+    ]
+  }
+}
